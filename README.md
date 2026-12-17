@@ -67,6 +67,10 @@ This project explores salary trends, programming language preferences, job roles
 ## 👨‍💻 Author
 
 **Khemraj**
+www.linkedin.com/in/
+khemraj-analyst
+Vanity URL name
+
 
 Aspiring Data Analyst
 
